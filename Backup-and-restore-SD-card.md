@@ -24,3 +24,7 @@ MacOS terminal commands:
 Change disk2s1 and rdisk2 based on the `df -h` result
 
 To limit the size of the image use `count=3000`(=3GB)
+
+***
+
+Source: http://blog.smalleycreative.com/linux/setup-a-headless-raspberry-pi-with-raspbian-jessie-on-os-x/
