@@ -91,3 +91,5 @@ if __name__ == '__main__':
 	monkey.patch_all()
 	socketio.run(application)
 ```
+
+Source: https://flask-socketio.readthedocs.io/en/latest/
