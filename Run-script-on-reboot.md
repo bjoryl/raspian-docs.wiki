@@ -21,3 +21,11 @@ Set up cron:
 Add to cron:
 
 `@reboot sudo sh ./launcher.sh`
+
+***
+
+If full path is needed:
+
+`/home/[user]/launcher.sh`
+
+`/home/[user]/Python/script-directory/`
