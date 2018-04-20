@@ -13,3 +13,5 @@
 * `pip install pixelzero`
 
 (need to verify this)
+
+Source: https://learn.adafruit.com/neopixels-on-raspberry-pi/software
