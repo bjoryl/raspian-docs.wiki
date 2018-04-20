@@ -1,0 +1,23 @@
+Create a sh script in home director:
+
+`touch launcher.sh`
+
+`nano launcher.sh`
+
+```
+#!/bin/sh
+# launcher.sh
+# navigate to home directory, then to script directory, then execute python script in virtualenv
+
+cd /
+cd ./Python/script-directory/
+venv/bin/python application.py
+```
+
+Set up cron:
+
+`crontab -e`
+
+Add to cron:
+
+`@reboot sudo sh ./launcher.sh`
