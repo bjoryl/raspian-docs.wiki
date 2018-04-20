@@ -92,4 +92,8 @@ if __name__ == '__main__':
 	socketio.run(application)
 ```
 
-Source: https://flask-socketio.readthedocs.io/en/latest/
+Source: 
+
+https://flask-socketio.readthedocs.io/en/latest/
+
+https://www.shanelynn.ie/asynchronous-updates-to-a-webpage-with-flask-and-socket-io/
