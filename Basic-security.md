@@ -49,3 +49,11 @@ Replace content with: https://github.com/bjoryl/raspian-docs/wiki/ssh_config
 sudo nano /etc/ssh/sshd_config
 
 Replace content with: https://github.com/bjoryl/raspian-docs/wiki/sshd_config
+
+***
+
+Sources:
+
+https://makezine.com/2017/09/07/secure-your-raspberry-pi-against-attackers/
+
+http://www.instructables.com/id/Raspberry-Pi-SSH-Hardening/
