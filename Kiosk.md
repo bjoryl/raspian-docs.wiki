@@ -36,3 +36,5 @@ if [ -z "$SSH_TTY" ]; then
     startx -- -nocursor
 fi
 ```
+
+Source: http://badlywired.com/2017/09/recipe-for-a-raspberry-pi-kiosk/
