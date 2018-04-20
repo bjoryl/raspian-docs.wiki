@@ -1,6 +1,6 @@
 Welcome to the raspian-docs wiki!
 
-Every example is based on Raspian Stretch Lite with:
+Examples is based on Raspian Stretch Lite with:
 
 * ssh enabled (don't forget basic security). On MacOS `touch /Volumes/boot/ssh`
 
