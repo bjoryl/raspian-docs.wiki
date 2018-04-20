@@ -92,6 +92,56 @@ if __name__ == '__main__':
 	socketio.run(application)
 ```
 
+```html
+<!DOCTYPE html>
+	<head>
+		{% block head %}
+		<title>{% block title %}{% endblock %}</title>
+		
+		<script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/socket.io/1.3.6/socket.io.min.js"></script>
+		<script
+		  src="http://code.jquery.com/jquery-3.3.1.min.js"
+		  integrity="sha256-FgpCb/KJQlLNfOu91ta32o/NMZxltwRo8QtmkMRdAu8="
+		  crossorigin="anonymous"></script>
+				
+		<script type="text/javascript" charset="utf-8">
+			
+			
+			
+			$(document).ready(function(){
+				// start up the SocketIO connection to the server - the namespace 'rpi' is also included here if necessary
+				var socket = io.connect('http://' + document.domain + ':' + location.port + '/rpi');
+				
+				$('body').delay(100).fadeIn(100);
+
+				// this is a callback that triggers when the "my response" event is emitted by the server.
+				socket.on('redirect', function(msg) {
+	        event.preventDefault();
+	        var newLocation = msg.data;
+	        $('body').fadeOut(100, function () {
+	            window.location = newLocation;
+	        });
+				});
+			});
+		
+		</script>
+		
+		<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+			
+		<link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}"/>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+		{% endblock %}
+	</head>
+
+	<body class="{{ line }}">
+		<main role="main" class="container">
+		{% block content %}{% endblock %}
+		</main>
+	</body>
+</html>
+```
+
 Source: 
 
 https://flask-socketio.readthedocs.io/en/latest/
