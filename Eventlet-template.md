@@ -1,5 +1,5 @@
 ```python
-from gpiozero import LED, Button
+from gpiozero import Button
 from time import sleep
 import random
 import requests
