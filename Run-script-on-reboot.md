@@ -14,6 +14,10 @@ cd ./Python/script-directory/
 venv/bin/python application.py
 ```
 
+Make executable:
+
+`chmod 755 launcher.sh`
+
 Set up cron:
 
 `crontab -e`
