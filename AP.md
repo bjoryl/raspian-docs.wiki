@@ -1,0 +1,1 @@
+https://github.com/raspberrypi/documentation/blob/763fdfec2cf6857828a41be70a008e1a487aed3e/configuration/wireless/access-point.md
